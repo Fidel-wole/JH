@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "tsc --build tsconfig.json && nodemon --watch src --exec ts-node src/index.ts",
-    "build": "rimraf ./build && tsc",
-    "start": "node build/index.js",
+    "dev": "node init && tsc --build tsconfig.json && nodemon --watch src --exec ts-node src/index.ts",
+    "build": "node init && rimraf ./build && tsc",
+    "start": "node init && node build/index.js",
     "lint": "eslint . --ext .ts,.js",
     "lint:fix": "eslint . --ext .ts,.js --fix",
     "test": "jest",
